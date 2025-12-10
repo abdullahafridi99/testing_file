@@ -1,0 +1,32 @@
+a:link {
+  color: red;
+}
+.link_1:visited {
+  color: green;
+}
+.link_2:visited {
+  color: aqua;
+}
+.link_1:hover {
+  color: black;
+}
+.link_2:hover {
+  color: blue;
+}
+.link_1:active {
+  color: blueviolet;
+}
+input {
+  /* border: none; */
+}
+input:focus {
+  outline: red solid, 5px;
+}
+input {
+  background-color: black;
+  color: white;
+}
+button:hover {
+  background-color: white;
+  color: black;
+}
